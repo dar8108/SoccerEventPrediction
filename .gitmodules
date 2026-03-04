@@ -1,0 +1,3 @@
+[submodule "ball-action-spotting"]
+	path = ball-action-spotting
+	url = https://github.com/recokick/ball-action-spotting.git
